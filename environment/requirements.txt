@@ -1,0 +1,22 @@
+jupyterlab
+ipykernel
+
+# Neuroimaging
+pybids
+nibabel
+nilearn
+
+# Scientific computing
+numpy
+scipy
+pandas
+scikit-learn
+statsmodels
+
+# Visualization
+matplotlib
+seaborn
+
+# Development
+pytest
+ruff

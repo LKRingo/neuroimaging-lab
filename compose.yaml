@@ -1,0 +1,12 @@
+services:
+  neuroimaging:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: neuroimaging-lab:base
+    container_name: neuroimaging-lab
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    ports:
+      - "8888:8888"

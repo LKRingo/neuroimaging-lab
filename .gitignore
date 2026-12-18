@@ -1,0 +1,19 @@
+# Raw datasets
+data/raw/
+
+# macOS
+.DS_Store
+.Trashes/
+
+# Temporary files
+.Trash-0/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+*.tmp
+
+# Archived development files
+archive/
